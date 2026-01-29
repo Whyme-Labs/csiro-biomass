@@ -1,0 +1,20 @@
+{
+  "id": "whymelabs/dinov2-sam3-blend",
+  "title": "DINOv2 SAM3 Blend",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/transformers-dev-wheel",
+    "whymelabs/sam3-weights",
+    "whymelabs/sam3-fulldata-weights-v2",
+    "whymelabs/dinov2-ridge-models",
+    "whymelabs/dinov2-vitb14-weights"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

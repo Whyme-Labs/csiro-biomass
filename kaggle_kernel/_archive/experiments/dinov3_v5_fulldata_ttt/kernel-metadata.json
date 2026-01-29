@@ -1,0 +1,18 @@
+{
+  "id": "whymelabs/dinov3-v5-fulldata-head-only-ttt",
+  "title": "DINOv3 V5 FullData Head-Only TTT",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/transformers-dev-wheel",
+    "whymelabs/dinov3-v5-fulldata-weights",
+    "whymelabs/dinov3-vitl16-model"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

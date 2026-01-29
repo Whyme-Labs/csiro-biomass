@@ -1,0 +1,24 @@
+{
+  "id": "whymelabs/dinov3-2-stream-v14e-manual-preprocess",
+  "title": "DINOv3 2-Stream V14e (Manual Preprocess)",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov3-vith16plus-pretrained",
+    "whymelabs/dinov3-v14e-weights",
+    "whymelabs/transformers-dev-wheel"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ],
+  "keywords": [
+    "dinov3",
+    "biomass",
+    "two-stream",
+    "regression"
+  ]
+}

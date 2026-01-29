@@ -1,0 +1,18 @@
+{
+  "id": "whymelabs/dinov3-vit-l-3-stream-v2-submission",
+  "title": "DINOv3 ViT-L 3-Stream V2 Submission",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/transformers-dev-wheel",
+    "whymelabs/dinov3-vitl-3stream-v2-weights",
+    "whymelabs/dinov3-vitl16-pretrained"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

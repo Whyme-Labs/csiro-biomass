@@ -1,0 +1,19 @@
+{
+  "id": "whymelabs/biomass-dinov2-cpt-sam3mask",
+  "title": "Biomass DINOv2 CPT SAM3Mask",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov2-cpt-sam3mask-weights",
+    "whymelabs/dinov2-large-pretrained",
+    "whymelabs/sam3-weights",
+    "whymelabs/transformers-dev-wheel"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

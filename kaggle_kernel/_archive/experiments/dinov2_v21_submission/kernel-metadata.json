@@ -1,0 +1,26 @@
+{
+  "id": "whymelabs/dinov2-v21-fused-metric-overlap",
+  "id_no": 107211431,
+  "title": "DINOv2 V21 Fused Metric Overlap",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "whymelabs/dinov2-large-pretrained",
+    "whymelabs/dinov2-v21-weights"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "csiro-biomass"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:58f63ed194fa7d5c55181f1e8ec0be141e9211efa23bc7501c1c865f7e00057d",
+  "machine_shape": "Gpu"
+}

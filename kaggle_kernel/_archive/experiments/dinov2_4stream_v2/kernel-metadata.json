@@ -1,0 +1,15 @@
+{
+  "id": "whymelabs/dinov2-4-stream-v2-submission",
+  "title": "DINOv2 4-Stream V2 Submission",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov2-4stream-v2-weights",
+    "whymelabs/dinov2-large-pretrained"
+  ],
+  "competition_sources": ["csiro-biomass"]
+}

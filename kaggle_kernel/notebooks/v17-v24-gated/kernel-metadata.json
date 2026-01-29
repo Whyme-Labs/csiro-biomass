@@ -1,0 +1,17 @@
+{
+  "id": "whymelabs/v17-v24-gated-submission",
+  "title": "V17+V24 Gated Submission",
+  "code_file": "submission_v17_v24_gated.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov2-v17-multiseed-weights",
+    "whymelabs/classifier-v24-weights"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

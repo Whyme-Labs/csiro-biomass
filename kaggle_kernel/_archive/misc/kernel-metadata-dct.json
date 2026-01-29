@@ -1,0 +1,16 @@
+{
+  "id": "whymelabs/csiro-biomass-dct",
+  "title": "CSIRO Biomass DCT",
+  "code_file": "submission_dct.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dct-biomass"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

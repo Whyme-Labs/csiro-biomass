@@ -1,0 +1,58 @@
+[{"stream_name":"stderr","time":14.155604562,"data":"/usr/local/lib/python3.12/dist-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.\n"}
+,{"stream_name":"stderr","time":14.155671545,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14.155677692,"data":"/usr/local/lib/python3.12/dist-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.\n"}
+,{"stream_name":"stderr","time":14.155683045,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":16.638592807,"data":"PyTorch: 2.8.0+cu126\n"}
+,{"stream_name":"stdout","time":16.678086965,"data":"CUDA available: True\n"}
+,{"stream_name":"stdout","time":16.678113845,"data":"Device: cuda\n"}
+,{"stream_name":"stdout","time":16.67811856,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":16.678122996,"data":"CSIRO Biomass Prediction - DINOv2 Ensemble\n"}
+,{"stream_name":"stdout","time":16.67812701,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":16.691720411,"data":"Test rows: 5\n"}
+,{"stream_name":"stdout","time":16.698063132,"data":"Unique test images: 1\n"}
+,{"stream_name":"stdout","time":16.698751645,"data":"\n"}
+,{"stream_name":"stdout","time":16.698760095,"data":"==================================================\n"}
+,{"stream_name":"stdout","time":16.698764609,"data":"Loading fold 0...\n"}
+,{"stream_name":"stderr","time":22.241121305,"data":"\rInference:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rInference: 100%|██████████| 1/1 [00:01\u003c00:00,  1.09s/it]\rInference: 100%|██████████| 1/1 [00:01\u003c00:00,  1.11s/it]\n"}
+,{"stream_name":"stdout","time":22.241248357,"data":"Fold 0: predictions shape (1, 5)\n"}
+,{"stream_name":"stdout","time":22.26100424,"data":"\n"}
+,{"stream_name":"stdout","time":22.261031653,"data":"==================================================\n"}
+,{"stream_name":"stdout","time":22.261038052,"data":"Loading fold 1...\n"}
+,{"stream_name":"stderr","time":26.611411455,"data":"\rInference:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rInference: 100%|██████████| 1/1 [00:00\u003c00:00,  2.44it/s]\rInference: 100%|██████████| 1/1 [00:00\u003c00:00,  2.20it/s]\n"}
+,{"stream_name":"stdout","time":26.611703861,"data":"Fold 1: predictions shape (1, 5)\n"}
+,{"stream_name":"stdout","time":26.634671459,"data":"\n"}
+,{"stream_name":"stdout","time":26.634692626,"data":"==================================================\n"}
+,{"stream_name":"stdout","time":26.634696924,"data":"Loading fold 2...\n"}
+,{"stream_name":"stderr","time":30.8089592,"data":"\rInference:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rInference: 100%|██████████| 1/1 [00:00\u003c00:00,  2.56it/s]\rInference: 100%|██████████| 1/1 [00:00\u003c00:00,  2.30it/s]\n"}
+,{"stream_name":"stdout","time":30.809153903,"data":"Fold 2: predictions shape (1, 5)\n"}
+,{"stream_name":"stdout","time":30.828132133,"data":"\n"}
+,{"stream_name":"stdout","time":30.828160916,"data":"==================================================\n"}
+,{"stream_name":"stdout","time":30.828165753,"data":"Loading fold 3...\n"}
+,{"stream_name":"stderr","time":34.921996183,"data":"\rInference:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rInference: 100%|██████████| 1/1 [00:00\u003c00:00,  2.20it/s]\rInference: 100%|██████████| 1/1 [00:00\u003c00:00,  2.00it/s]\n"}
+,{"stream_name":"stdout","time":34.922271889,"data":"Fold 3: predictions shape (1, 5)\n"}
+,{"stream_name":"stdout","time":34.941046261,"data":"\n"}
+,{"stream_name":"stdout","time":34.941074392,"data":"Total folds loaded: 4\n"}
+,{"stream_name":"stdout","time":34.941077879,"data":"\n"}
+,{"stream_name":"stdout","time":34.941080198,"data":"Ensembling predictions...\n"}
+,{"stream_name":"stdout","time":34.941173236,"data":"Final predictions shape: (1, 5)\n"}
+,{"stream_name":"stdout","time":34.941179774,"data":"\n"}
+,{"stream_name":"stdout","time":34.941183295,"data":"Prediction statistics:\n"}
+,{"stream_name":"stdout","time":34.941578868,"data":"  Dry_Green_g: mean=4.48, std=0.00\n"}
+,{"stream_name":"stdout","time":34.941672969,"data":"  Dry_Dead_g: mean=4.19, std=0.00\n"}
+,{"stream_name":"stdout","time":34.94180646,"data":"  Dry_Clover_g: mean=3.57, std=0.00\n"}
+,{"stream_name":"stdout","time":34.94189743,"data":"  GDM_g: mean=8.05, std=0.00\n"}
+,{"stream_name":"stdout","time":34.941977107,"data":"  Dry_Total_g: mean=12.23, std=0.00\n"}
+,{"stream_name":"stdout","time":34.941989087,"data":"\n"}
+,{"stream_name":"stdout","time":34.942000081,"data":"Creating submission...\n"}
+,{"stream_name":"stdout","time":34.951722703,"data":"Saved submission.csv with 5 rows\n"}
+,{"stream_name":"stdout","time":34.951744951,"data":"\n"}
+,{"stream_name":"stdout","time":34.951748708,"data":"Done!\n"}
+,{"stream_name":"stderr","time":38.882888543,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":38.882954579,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":39.127216452,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":39.127247722,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":39.914120525,"data":"/usr/local/lib/python3.12/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":39.914161201,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":39.956188168,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":41.181951224,"data":"[NbConvertApp] Writing 328214 bytes to __results__.html\n"}
+]

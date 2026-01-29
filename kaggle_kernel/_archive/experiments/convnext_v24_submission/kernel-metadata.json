@@ -1,0 +1,16 @@
+{
+  "id": "whymelabs/convnext-v24-submission",
+  "title": "ConvNeXt V24 Submission",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/convnext-v24-weights"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

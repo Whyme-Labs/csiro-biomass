@@ -1,0 +1,37 @@
+[{"stream_name":"stderr","time":15.226155668,"data":"/usr/local/lib/python3.11/dist-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.\n"}
+,{"stream_name":"stderr","time":15.226209956,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15.226214164,"data":"/usr/local/lib/python3.11/dist-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.\n"}
+,{"stream_name":"stderr","time":15.22621752,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":17.513607086,"data":"PyTorch: 2.6.0+cu124\n"}
+,{"stream_name":"stdout","time":17.561177521,"data":"CUDA available: True\n"}
+,{"stream_name":"stdout","time":17.561208464,"data":"Device: cuda\n"}
+,{"stream_name":"stdout","time":17.561383763,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":17.561395073,"data":"CSIRO Biomass Prediction - EfficientNet-B3\n"}
+,{"stream_name":"stdout","time":17.561400064,"data":"============================================================\n"}
+,{"stream_name":"stderr","time":17.56202582,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":17.562038594,"data":"  File \"/kaggle/src/script.py\", line 257, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":17.562207178,"data":"    main()\n"}
+,{"stream_name":"stderr","time":17.562295617,"data":"  File \"/kaggle/src/script.py\", line 174, in main\n"}
+,{"stream_name":"stderr","time":17.562374741,"data":"    test_df = pd.read_csv(COMPETITION_DATA / \"test.csv\")\n"}
+,{"stream_name":"stderr","time":17.562857936,"data":"              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":17.562907066,"data":"  File \"/usr/local/lib/python3.11/dist-packages/pandas/io/parsers/readers.py\", line 1026, in read_csv\n"}
+,{"stream_name":"stderr","time":17.563186905,"data":"    return _read(filepath_or_buffer, kwds)\n"}
+,{"stream_name":"stderr","time":17.563545597,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":17.563599426,"data":"  File \"/usr/local/lib/python3.11/dist-packages/pandas/io/parsers/readers.py\", line 620, in _read\n"}
+,{"stream_name":"stderr","time":17.563863865,"data":"    parser = TextFileReader(filepath_or_buffer, **kwds)\n"}
+,{"stream_name":"stderr","time":17.564284098999998,"data":"             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":17.564778665,"data":"  File \"/usr/local/lib/python3.11/dist-packages/pandas/io/parsers/readers.py\", line 1620, in __init__\n"}
+,{"stream_name":"stderr","time":17.564794582,"data":"    self._engine = self._make_engine(f, self.engine)\n"}
+,{"stream_name":"stderr","time":17.564959571,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":17.565003347,"data":"  File \"/usr/local/lib/python3.11/dist-packages/pandas/io/parsers/readers.py\", line 1880, in _make_engine\n"}
+,{"stream_name":"stderr","time":17.565389762,"data":"    self.handles = get_handle(\n"}
+,{"stream_name":"stderr","time":17.565578502,"data":"                   ^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":17.565611053,"data":"  File \"/usr/local/lib/python3.11/dist-packages/pandas/io/common.py\", line 873, in get_handle\n"}
+,{"stream_name":"stderr","time":17.565901504,"data":"    handle = open(\n"}
+,{"stream_name":"stderr","time":17.565996218,"data":"             ^^^^^\n"}
+,{"stream_name":"stderr","time":17.566074674,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/csiro-biomass/test.csv'\n"}
+,{"stream_name":"stderr","time":22.091321893,"data":"/usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":22.091354587,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":22.130729241,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":23.275174513,"data":"[NbConvertApp] Writing 313352 bytes to __results__.html\n"}
+]

@@ -1,0 +1,18 @@
+{
+  "id": "whymelabs/sam3-v2-inference",
+  "title": "SAM3 v2 Inference",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/sam3-weights",
+    "whymelabs/sam3-v2-weights",
+    "whymelabs/transformers-dev-wheel"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "whymelabs/csiro-biomass-v4-ensemble",
+  "title": "CSIRO Biomass V4 5-Fold Ensemble",
+  "code_file": "submission_v4.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": ["whymelabs/csiro-biomass-v4-weights"],
+  "competition_sources": ["csiro-biomass"],
+  "kernel_sources": []
+}

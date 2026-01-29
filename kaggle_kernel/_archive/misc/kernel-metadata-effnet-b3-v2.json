@@ -1,0 +1,16 @@
+{
+  "id": "whymelabs/csiro-biomass-effnet-b3-v2",
+  "title": "CSIRO Biomass EfficientNet B3 V2",
+  "code_file": "submission_effnet_b3_v2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/efficientnet-biomass"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "whymelabs/biomass-weighted-log",
+  "title": "Biomass Weighted Log",
+  "code_file": "biomass-weighted-log.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "false",
+  "enable_gpu": "true",
+  "enable_internet": "false",
+  "competition_sources": ["csiro-biomass"],
+  "dataset_sources": ["whymelabs/weighted-log-biomass-weights"]
+}

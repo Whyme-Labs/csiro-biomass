@@ -1,0 +1,18 @@
+{
+  "id": "whymelabs/dinov3-v5-kd-ensemble",
+  "title": "DINOv3 V5 KD Ensemble",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/transformers-dev-wheel",
+    "whymelabs/dinov3-vitl16-model",
+    "whymelabs/dinov3-v5-kd-weights"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

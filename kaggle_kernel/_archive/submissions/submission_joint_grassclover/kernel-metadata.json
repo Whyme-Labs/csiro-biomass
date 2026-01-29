@@ -1,0 +1,16 @@
+{
+  "id": "whymelabs/dinov3-joint-grassclover-submission",
+  "title": "DINOv3 Joint GrassClover Submission",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov3-joint-grassclover-weights"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

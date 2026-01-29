@@ -1,0 +1,16 @@
+{
+  "id": "whymelabs/csiro-biomass-densenet-v3",
+  "title": "CSIRO Biomass DenseNet V3",
+  "code_file": "submission_densenet_v3.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/densenet-biomass"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

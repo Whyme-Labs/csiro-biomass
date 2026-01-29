@@ -1,0 +1,20 @@
+{
+  "id": "whymelabs/biomass-dual-encoder",
+  "title": "Biomass Dual Encoder",
+  "code_file": "biomass-dual-encoder.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": ["gpu"],
+  "dataset_sources": [
+    "whymelabs/dual-encoder-biomass-weights-v2"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "csiro-biomass"
+  ],
+  "model_sources": []
+}

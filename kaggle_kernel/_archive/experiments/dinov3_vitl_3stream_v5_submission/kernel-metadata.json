@@ -1,0 +1,18 @@
+{
+  "id": "whymelabs/dinov3-vit-l-3stream-v5-finetuned",
+  "title": "DINOv3 ViT-L 3Stream V5 FineTuned",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/transformers-dev-wheel",
+    "whymelabs/dinov3-vitl-3stream-v5-weights",
+    "whymelabs/dinov3-vitl16-model"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

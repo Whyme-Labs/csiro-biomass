@@ -1,0 +1,17 @@
+{
+  "id": "whymelabs/dinov2-ridge-inference",
+  "title": "DINOv2 Ridge Inference",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov2-ridge-models",
+    "whymelabs/dinov2-vitb14-weights"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

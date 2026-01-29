@@ -1,0 +1,17 @@
+{
+  "id": "whymelabs/stacking-dinov2-4stream-dinov3-v15b-ridge-blend",
+  "title": "Stacking DINOv2-4Stream + DINOv3-V15b Ridge Blend",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov2-large-pretrained",
+    "whymelabs/dinov3-vith16plus-pretrained",
+    "whymelabs/dinov2-4stream-weights",
+    "whymelabs/dinov3-v15b-weights"
+  ],
+  "competition_sources": ["csiro-biomass"]
+}

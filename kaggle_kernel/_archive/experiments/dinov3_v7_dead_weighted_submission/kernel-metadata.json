@@ -1,0 +1,18 @@
+{
+  "id": "whymelabs/dinov3-vit-l-3stream-v7-dead-weighted",
+  "title": "DINOv3 ViT-L 3Stream V7 Dead Weighted",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/transformers-dev-wheel",
+    "whymelabs/dinov3-v7-dead-weighted",
+    "whymelabs/dinov3-vitl16-model"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

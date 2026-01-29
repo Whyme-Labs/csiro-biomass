@@ -1,0 +1,12 @@
+{
+  "id": "whymelabs/biomass-simple-robust",
+  "title": "Biomass Simple Robust",
+  "code_file": "biomass-simple-robust.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "false",
+  "enable_gpu": "true",
+  "enable_internet": "false",
+  "competition_sources": ["csiro-biomass"],
+  "dataset_sources": ["whymelabs/simple-robust-biomass-weights"]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "whymelabs/biomass-convnextl-6ch-400ep",
+  "id_no": 105906649,
+  "title": "Biomass ConvNeXtL 6ch 400ep",
+  "code_file": "biomass-convnextl-6ch-400ep.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "whymelabs/convnextl-6ch-400ep-biomass"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "csiro-biomass"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:7a9d2a6b13b3566aa6cc5a22447f3b3f99acf55dce44408deb90584b6d4b0dde",
+  "machine_shape": "Gpu"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "whymelabs/csiro-biomass-segment",
+  "title": "CSIRO Biomass Segmentation Approach",
+  "code_file": "submission_segment.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["whymelabs/csiro-biomass-segment-models"],
+  "competition_sources": ["csiro-biomass"],
+  "kernel_sources": []
+}

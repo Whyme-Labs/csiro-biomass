@@ -1,0 +1,40 @@
+[{"stream_name":"stderr","time":13.048364433,"data":"/usr/local/lib/python3.11/dist-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.\n"}
+,{"stream_name":"stderr","time":13.048425998999999,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13.048430667,"data":"/usr/local/lib/python3.11/dist-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.\n"}
+,{"stream_name":"stderr","time":13.048434231,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":17.330502705,"data":"Device: cuda\n"}
+,{"stream_name":"stdout","time":17.344620556,"data":"Test samples: 5\n"}
+,{"stream_name":"stdout","time":17.344648017,"data":"Submission rows: 5\n"}
+,{"stream_name":"stdout","time":22.469541979,"data":"Loaded model from epoch 179 with loss 0.0514\n"}
+,{"stream_name":"stderr","time":23.269995714,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":23.270032986,"data":"  File \"/usr/local/lib/python3.11/dist-packages/pandas/core/indexes/base.py\", line 3805, in get_loc\n"}
+,{"stream_name":"stderr","time":23.270585092,"data":"    return self._engine.get_loc(casted_key)\n"}
+,{"stream_name":"stderr","time":23.270927784,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.270970364,"data":"  File \"index.pyx\", line 167, in pandas._libs.index.IndexEngine.get_loc\n"}
+,{"stream_name":"stderr","time":23.272080665,"data":"  File \"index.pyx\", line 196, in pandas._libs.index.IndexEngine.get_loc\n"}
+,{"stream_name":"stderr","time":23.272137094,"data":"  File \"pandas/_libs/hashtable_class_helper.pxi\", line 7081, in pandas._libs.hashtable.PyObjectHashTable.get_item\n"}
+,{"stream_name":"stderr","time":23.273370167,"data":"  File \"pandas/_libs/hashtable_class_helper.pxi\", line 7089, in pandas._libs.hashtable.PyObjectHashTable.get_item\n"}
+,{"stream_name":"stderr","time":23.273423556,"data":"KeyError: 'row_id'\n"}
+,{"stream_name":"stderr","time":23.273493857,"data":"\n"}
+,{"stream_name":"stderr","time":23.273510469,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":23.273517367,"data":"\n"}
+,{"stream_name":"stderr","time":23.273533315,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":23.273538992,"data":"  File \"/kaggle/src/script.py\", line 185, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":23.273738749,"data":"    main()\n"}
+,{"stream_name":"stderr","time":23.273753675,"data":"  File \"/kaggle/src/script.py\", line 171, in main\n"}
+,{"stream_name":"stderr","time":23.273932641,"data":"    row_id = row[\"row_id\"]\n"}
+,{"stream_name":"stderr","time":23.274139017,"data":"             ~~~^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.274163501,"data":"  File \"/usr/local/lib/python3.11/dist-packages/pandas/core/series.py\", line 1121, in __getitem__\n"}
+,{"stream_name":"stderr","time":23.274513508,"data":"    return self._get_value(key)\n"}
+,{"stream_name":"stderr","time":23.274780546,"data":"           ^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.274825273,"data":"  File \"/usr/local/lib/python3.11/dist-packages/pandas/core/series.py\", line 1237, in _get_value\n"}
+,{"stream_name":"stderr","time":23.275143676,"data":"    loc = self.index.get_loc(label)\n"}
+,{"stream_name":"stderr","time":23.275418293,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.275432627,"data":"  File \"/usr/local/lib/python3.11/dist-packages/pandas/core/indexes/base.py\", line 3812, in get_loc\n"}
+,{"stream_name":"stderr","time":23.276000225,"data":"    raise KeyError(key) from err\n"}
+,{"stream_name":"stderr","time":23.27601721,"data":"KeyError: 'row_id'\n"}
+,{"stream_name":"stderr","time":27.948716652999998,"data":"/usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":27.948756098,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":27.994260539,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":29.140513241,"data":"[NbConvertApp] Writing 303902 bytes to __results__.html\n"}
+]

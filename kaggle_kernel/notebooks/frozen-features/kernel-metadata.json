@@ -1,0 +1,17 @@
+{
+  "id": "whymelabs/biomass-frozen-features",
+  "title": "Biomass Frozen Features",
+  "code_file": "biomass-frozen-features.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/frozen-features-biomass-weights"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ],
+  "kernel_sources": []
+}

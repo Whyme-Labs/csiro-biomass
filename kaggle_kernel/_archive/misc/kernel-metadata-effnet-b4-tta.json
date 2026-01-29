@@ -1,0 +1,16 @@
+{
+  "id": "whymelabs/csiro-biomass-effnet-b4-tta",
+  "title": "CSIRO Biomass EfficientNet B4 TTA",
+  "code_file": "submission_effnet_b4_tta.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/efficientnet-biomass"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

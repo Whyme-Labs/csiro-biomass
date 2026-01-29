@@ -1,0 +1,18 @@
+{
+  "id": "whymelabs/sam3-composition",
+  "title": "SAM3 Composition",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/transformers-dev-wheel",
+    "whymelabs/sam3-weights",
+    "whymelabs/sam3-composition-models"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

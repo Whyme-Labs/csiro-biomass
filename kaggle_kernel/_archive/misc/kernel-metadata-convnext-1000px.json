@@ -1,0 +1,14 @@
+{
+  "id": "whymelabs/biomass-convnext-1000px",
+  "title": "Biomass ConvNeXt-Base 1000px",
+  "code_file": "submission_convnext_1000px.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

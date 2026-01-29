@@ -1,0 +1,17 @@
+{
+  "id": "whymelabs/safe-blend-v17-v13-v22c",
+  "title": "Safe Blend V17 V13 V22c",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov2-large-pretrained",
+    "whymelabs/dinov2-v13-gating-weights",
+    "whymelabs/dinov2-v17-3stream-weights",
+    "whymelabs/dinov2-v22c-weights"
+  ],
+  "competition_sources": ["csiro-biomass"]
+}

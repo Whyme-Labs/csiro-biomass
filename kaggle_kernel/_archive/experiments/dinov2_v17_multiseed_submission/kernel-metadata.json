@@ -1,0 +1,15 @@
+{
+  "id": "whymelabs/dinov2-v17-multiseed-25models",
+  "title": "DINOv2 V17 MultiSeed 25Models",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov2-large-pretrained",
+    "whymelabs/dinov2-v17-multiseed-weights"
+  ],
+  "competition_sources": ["csiro-biomass"]
+}

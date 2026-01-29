@@ -1,0 +1,16 @@
+{
+  "id": "whymelabs/csiro-biomass-efficientnet-b3",
+  "title": "CSIRO Biomass EfficientNet-B3",
+  "code_file": "submission_b3_logspace.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/efficientnet-b3-biomass"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

@@ -1,0 +1,20 @@
+[{"stream_name":"stderr","time":12.787304759,"data":"/usr/local/lib/python3.11/dist-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.\n"}
+,{"stream_name":"stderr","time":12.787371255,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12.787376821,"data":"/usr/local/lib/python3.11/dist-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.\n"}
+,{"stream_name":"stderr","time":12.787380315,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":17.034475211,"data":"Device: cuda\n"}
+,{"stream_name":"stdout","time":24.330058927,"data":"Loaded model from epoch 179 with loss 0.0514\n"}
+,{"stream_name":"stdout","time":24.340910759,"data":"Test samples: 5\n"}
+,{"stream_name":"stdout","time":24.344954735,"data":"Unique test images: 1\n"}
+,{"stream_name":"stdout","time":25.680698367,"data":"Submission saved: 5 rows\n"}
+,{"stream_name":"stdout","time":25.687647353,"data":"                    sample_id     target\n"}
+,{"stream_name":"stdout","time":25.68766984,"data":"0  ID1001187975__Dry_Clover_g   0.000148\n"}
+,{"stream_name":"stdout","time":25.687676547,"data":"1    ID1001187975__Dry_Dead_g  28.366219\n"}
+,{"stream_name":"stdout","time":25.687681315,"data":"2   ID1001187975__Dry_Green_g  23.131563\n"}
+,{"stream_name":"stdout","time":25.687686343,"data":"3   ID1001187975__Dry_Total_g  51.497929\n"}
+,{"stream_name":"stdout","time":25.687691922,"data":"4         ID1001187975__GDM_g  23.131712\n"}
+,{"stream_name":"stderr","time":30.376266385,"data":"/usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":30.376304796,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":30.416840507,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":31.581333711,"data":"[NbConvertApp] Writing 307747 bytes to __results__.html\n"}
+]

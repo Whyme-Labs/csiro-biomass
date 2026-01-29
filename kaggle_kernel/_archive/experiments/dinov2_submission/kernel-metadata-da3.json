@@ -1,0 +1,14 @@
+{
+  "id": "whymelabs/biomass-da3-depth",
+  "title": "Biomass DA3 Depth",
+  "code_file": "submission_da3_depth.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/da3-depth-biomass-weights"
+  ],
+  "competition_sources": ["csiro-biomass"]
+}

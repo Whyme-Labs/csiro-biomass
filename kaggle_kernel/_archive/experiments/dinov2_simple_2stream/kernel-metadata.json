@@ -1,0 +1,15 @@
+{
+  "id": "whymelabs/dinov2-simple-2stream",
+  "title": "DINOv2 Simple 2-Stream",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov2-simple-2stream-weights",
+    "whymelabs/dinov2-large-hf"
+  ],
+  "competition_sources": ["csiro-biomass"]
+}

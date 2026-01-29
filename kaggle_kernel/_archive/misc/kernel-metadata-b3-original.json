@@ -1,0 +1,16 @@
+{
+  "id": "whymelabs/csiro-biomass-b3-original",
+  "title": "CSIRO Biomass B3 Original",
+  "code_file": "submission_b3.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/kaggle-weights-v2"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

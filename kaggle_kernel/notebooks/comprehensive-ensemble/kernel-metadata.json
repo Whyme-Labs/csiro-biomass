@@ -1,0 +1,17 @@
+{
+  "id": "whymelabs/biomass-comprehensive-ensemble",
+  "title": "Biomass Comprehensive Ensemble",
+  "code_file": "biomass-comprehensive-ensemble.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/comprehensive-biomass-weights"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ],
+  "kernel_sources": []
+}

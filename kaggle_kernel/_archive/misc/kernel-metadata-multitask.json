@@ -1,0 +1,16 @@
+{
+  "id": "whymelabs/csiro-biomass-multitask",
+  "title": "CSIRO Biomass Multitask",
+  "code_file": "submission_multitask.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/multitask-biomass"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

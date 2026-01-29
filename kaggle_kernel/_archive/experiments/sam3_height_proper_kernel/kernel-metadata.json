@@ -1,0 +1,18 @@
+{
+  "id": "whymelabs/sam3-height-proper-submission",
+  "title": "SAM3 Height Proper Submission",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/transformers-dev-wheel",
+    "whymelabs/sam3-height-proper-weights",
+    "whymelabs/sam3-weights"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

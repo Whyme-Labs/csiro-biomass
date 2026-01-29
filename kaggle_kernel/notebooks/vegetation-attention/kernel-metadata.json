@@ -1,0 +1,17 @@
+{
+  "id": "whymelabs/biomass-vegetation-attention",
+  "title": "Biomass Vegetation Attention",
+  "code_file": "biomass-vegetation-attention.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/vegetation-attention-weights"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ],
+  "kernel_sources": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "whymelabs/biomass-convnextl-512",
+  "title": "Biomass ConvNeXtL 512",
+  "code_file": "biomass-convnextl-512.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": ["gpu"],
+  "dataset_sources": [
+    "whymelabs/convnextl-512-biomass-weights"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "csiro-biomass"
+  ],
+  "model_sources": []
+}

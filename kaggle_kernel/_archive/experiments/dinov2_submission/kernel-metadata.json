@@ -1,0 +1,17 @@
+{
+  "id": "whymelabs/biomass-sam3-attention-da3",
+  "title": "Biomass SAM3 Attention DA3",
+  "code_file": "submission_sam3_attention_da3.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/sam3-attention-da3-models",
+    "whymelabs/sam3-weights",
+    "whymelabs/transformers-dev-wheel",
+    "whymelabs/da3-full-package"
+  ],
+  "competition_sources": ["csiro-biomass"]
+}

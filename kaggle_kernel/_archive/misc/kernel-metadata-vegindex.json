@@ -1,0 +1,16 @@
+{
+  "id": "whymelabs/csiro-biomass-vegindex",
+  "title": "CSIRO Biomass VegIndex",
+  "code_file": "submission_vegindex.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/vegindex-biomass"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}

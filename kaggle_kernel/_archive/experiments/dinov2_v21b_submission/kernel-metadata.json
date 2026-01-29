@@ -1,0 +1,15 @@
+{
+  "id": "whymelabs/dinov2-v21b-fixed-submission",
+  "title": "DINOv2 V21b Fixed Submission",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov2-large-pretrained",
+    "whymelabs/dinov2-v21b-weights"
+  ],
+  "competition_sources": ["csiro-biomass"]
+}

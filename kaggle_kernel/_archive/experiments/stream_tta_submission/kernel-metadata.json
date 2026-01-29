@@ -1,0 +1,15 @@
+{
+  "id": "whymelabs/v17-stream-tta-3offsets",
+  "title": "V17 3-Stream with Stream-TTA (3 offsets)",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/dinov2-large-pretrained",
+    "whymelabs/dinov2-v17-3stream-weights"
+  ],
+  "competition_sources": ["csiro-biomass"]
+}

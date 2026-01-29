@@ -1,0 +1,16 @@
+{
+  "id": "whymelabs/csiro-biomass-swinb",
+  "title": "CSIRO Biomass SwinB",
+  "code_file": "submission_swinb.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "whymelabs/swinb-biomass"
+  ],
+  "competition_sources": [
+    "csiro-biomass"
+  ]
+}
